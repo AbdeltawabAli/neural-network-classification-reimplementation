@@ -1,14 +1,33 @@
 # Neural Network Classification
 
-A multilayer perceptron classifies generated grayscale shapes. The notebook produces labeled images on demand, trains on one split, and shows where labels are confused on a separate split.
+Classifies generated grayscale disks, squares, and crosses with a small multilayer perceptron.
 
-This is a fresh implementation of the project idea, not a copy of the earlier tutorial or Kaggle code. The notebook generates its own demo inputs, and any reported scores describe that demo only.
+## How it works
+
+1. Render generated shapes, flatten the pixel grids, and split the examples.
+2. Fit a two-hidden-layer scikit-learn MLP on the training examples.
+3. Measure accuracy and visualize errors across the three held-out classes.
 
 ## Run locally
 
-```sh
-python -m pip install notebook numpy pandas matplotlib scikit-learn
-jupyter notebook neural-network-classification-reimplementation.ipynb
-```
+**Stack:** Python, Jupyter Notebook, NumPy, Matplotlib, scikit-learn.
 
-Run the cells from top to bottom. No data download, saved output, or credentials are included.
+1. Download or clone this repository and open its folder in a terminal.
+2. Install dependencies, then open the notebook:
+
+   ```bash
+   python -m pip install notebook numpy pandas matplotlib scikit-learn
+   jupyter notebook neural-network-classification-reimplementation.ipynb
+   ```
+
+3. Run the cells from top to bottom. No separate dataset is required.
+
+## Repository layout
+
+- [`neural-network-classification-reimplementation.ipynb`](neural-network-classification-reimplementation.ipynb): Project notebook.
+
+## Scope
+
+The inputs are generated shapes, not natural photographs. The demonstration does not establish performance on other image collections.
+
+This notebook is a fresh educational reimplementation of the project idea. It does not include copied tutorial code, credentials, or saved results.
